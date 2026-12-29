@@ -1,0 +1,1 @@
+# burs-almayan-tespit-projesi
